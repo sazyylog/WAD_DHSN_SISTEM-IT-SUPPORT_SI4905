@@ -12,7 +12,7 @@ class StatusLayananController extends Controller
         $response = Http::get('https://www.cloudflarestatus.com/api/v2/summary.json');
         $json = $response->json();
 
-        // Data tunggal
+        // Data berupa tunggal
         $namaLayanan = $json['page']['name'] ?? 'Cloudflare';
         $statusUmum = $json['status']['description'] ?? 'Tidak diketahui';
 
