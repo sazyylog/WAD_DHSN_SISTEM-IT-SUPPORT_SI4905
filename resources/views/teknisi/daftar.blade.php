@@ -10,7 +10,7 @@
     <div>
         <h2 class="text-gold fw-bold">Daftar Teknisi</h2>
         <p class="text-github-muted">
-            Manajemen data teknisi IT Support
+            Kelola data teknisi IT Support, keahlian khusus, dan kontak internal untuk mendukung layanan IT Helpdesk.
         </p>
     </div>
 
@@ -87,7 +87,7 @@
                     <tr>
                         <td colspan="6"
                             class="text-center text-github-muted py-4">
-                            Belum ada data teknisi.
+                            Belum ada data teknisi yang terdaftar dalam sistem.
                         </td>
                     </tr>
                 @endforelse
