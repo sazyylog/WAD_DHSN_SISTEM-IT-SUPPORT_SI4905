@@ -14,7 +14,23 @@ class DatabaseSeeder extends Seeder
             ['username' => 'admin'],
             [
                 'password' => Hash::make('admin123'),
-                'role' => 'admin',
+                'role'     => 'admin',
+            ]
+        );
+
+        User::updateOrCreate(
+            ['username' => 'teknisi'],
+            [
+                'password' => Hash::make('teknisi123'),
+                'role'     => 'teknisi',
+            ]
+        );
+
+        User::updateOrCreate(
+            ['username' => 'user'],
+            [
+                'password' => Hash::make('user123'),
+                'role'     => 'user',
             ]
         );
     }

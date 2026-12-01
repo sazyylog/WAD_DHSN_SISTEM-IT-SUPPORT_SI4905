@@ -1,207 +1,149 @@
+
 :root {
-    --bg: #f3f4f6;
-    --surface: #ffffff;
-    --border: #d5d9df;
-    --text: #1f2933;
-    --muted: #6b7280;
-    --accent: #1d5fa8;
+  --bg-main: #0d1117;
+  --bg-surface: #161b22;
+  --bg-surface-hover: #21262d;
+  --border-color: #30363d;
+  --gold-primary: #e3b341;
+  --gold-hover: #f0c654;
+  --text-main: #f0f6fc;
+  --text-muted: #8b949e;
 }
 
 body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    font-size: 15px;
-    line-height: 1.5;
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 32px 16px;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
 }
 
-.btn {
-    border-radius: 4px;
-    font-size: 14px;
-    padding: 6px 16px;
+/* Aksesoris Warna Teks & Border */
+.text-gold {
+  color: var(--gold-primary) !important;
 }
 
-.btn-sm {
-    padding: 3px 10px;
-    font-size: 13px;
+.text-github-muted {
+  color: var(--text-muted) !important;
 }
 
-.judul-halaman {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
+/* Sidebar Layout */
+.sidebar-github {
+  width: 270px;
+  min-height: 100vh;
+  background-color: var(--bg-surface);
+  border-right: 1px solid var(--border-color);
+  transition: all 0.25s ease;
 }
 
-.judul-halaman h1 {
-    font-size: 24px;
-    font-weight: 600;
-    margin: 0;
+.sidebar-brand {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
 }
 
-.toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 14px;
+.sidebar-heading {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  padding: 1rem 1.5rem 0.4rem;
+  font-weight: 700;
 }
 
-.filter {
-    display: flex;
-    gap: 6px;
+.sidebar-github .nav-link {
+  color: var(--text-main);
+  padding: 0.75rem 1.5rem;
+  border-left: 3px solid transparent;
+  font-size: 0.92rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  transition: all 0.2s ease;
 }
 
-#cari {
-    max-width: 280px;
-    border-radius: 4px;
-    border-color: var(--border);
-    font-size: 14px;
+.sidebar-github .nav-link:hover {
+  background-color: var(--bg-surface-hover);
+  color: var(--gold-primary);
 }
 
-.tabel-wrap {
-    overflow-x: auto;
+.sidebar-github .nav-link.active {
+  background-color: rgba(227, 179, 65, 0.12);
+  color: var(--gold-primary);
+  border-left-color: var(--gold-primary);
+  font-weight: 600;
 }
 
-.table {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    margin-bottom: 0;
+/* Topbar */
+.topbar-github {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0.85rem 1.5rem;
 }
 
-.table thead th {
-    background: #e8ebef;
-    border-bottom: 1px solid var(--border);
-    font-weight: 600;
-    font-size: 14px;
-    padding: 10px 12px;
-    white-space: nowrap;
+/* Card & Form */
+.card-custom {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  color: var(--text-main);
 }
 
-.table td,
-.table tbody th {
-    padding: 9px 12px;
-    vertical-align: middle;
+.form-control, .form-select {
+  background-color: var(--bg-main) !important;
+  border: 1px solid var(--border-color) !important;
+  color: #ffffff !important;
 }
 
-.table tbody tr:hover > * {
-    background: #f6f8fb;
+.form-control:focus, .form-select:focus {
+  border-color: var(--gold-primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(227, 179, 65, 0.25) !important;
 }
 
-.table-group-divider {
-    border-top-color: var(--border);
+.form-control::placeholder {
+  color: #6e7681 !important;
 }
 
-.badge {
-    font-weight: 500;
-    border-radius: 3px;
+/* Tombol Utama */
+.btn-custom-gold {
+  background-color: var(--gold-primary);
+  color: #0d1117;
+  border: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
 }
 
-td.aksi {
-    white-space: nowrap;
+.btn-custom-gold:hover {
+  background-color: var(--gold-hover);
+  color: #0d1117;
 }
 
-td.kosong {
-    text-align: center;
-    color: var(--muted);
-    padding: 24px 12px;
+/* Tabel */
+.table-github {
+  color: var(--text-main);
+  margin-bottom: 0;
 }
 
-/* ---------- tambah.html ---------- */
-
-.form-aset {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    max-width: 480px;
-    padding: 24px;
+.table-github thead th {
+  background-color: #1c2128;
+  color: var(--gold-primary);
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 600;
+  padding: 0.9rem 1rem;
 }
 
-legend {
-    font-size: 18px;
-    font-weight: 600;
-    margin-bottom: 20px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--border);
+.table-github tbody td {
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0.85rem 1rem;
 }
 
-.form-label {
-    font-weight: 500;
-    margin-bottom: 4px;
+.table-github tbody tr:hover td {
+  background-color: var(--bg-surface-hover);
 }
 
-.form-control,
-.form-select {
-    border-radius: 4px;
-    border-color: var(--border);
-    font-size: 15px;
-}
-
-.form-control:focus,
-.form-select:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 2px rgba(29, 95, 168, 0.18);
-}
-
-.alert {
-    font-size: 14px;
-    border-radius: 4px;
-    padding: 8px 12px;
-}
-
-@media (max-width: 576px) {
-    body {
-        padding: 16px 12px;
-    }
-
-    .judul-halaman h1 {
-        font-size: 20px;
-    }
-
-    #cari {
-        max-width: none;
-        width: 100%;
-    }
-
-    .table {
-        font-size: 13px;
-    }
-
-    .form-aset {
-        padding: 16px;
-    }
-}
-
-.cari-form {
-    margin: 0;
-    flex: 1;
-    display: flex;
-    justify-content: flex-end;
-}
-
-form.inline {
-    display: inline;
-}
-
-.filter .btn.active {
-    color: #fff;
-}
-
-.navbar-custom {
-    background-color: #1e3a8a;
-}
-.btn-primary-custom {
-    background-color: #1e3a8a;
-    border-color: #1e3a8a;
-    color: #fff;
-}
-.form-card {
-    background: #fff;
-    border: 1px solid #dee2e6;
-    border-radius: 8px;
-    padding: 24px;
+/* Badge Status */
+.badge-draft {
+  background-color: #30363d;
+  color: #f0f6fc;
+  border: 1px solid #484f58;
 }
