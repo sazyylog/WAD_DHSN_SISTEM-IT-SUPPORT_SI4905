@@ -11,7 +11,7 @@
         <p class="text-github-muted mb-0">Monitoring dan pengelolaan laporan kendala teknis perangkat maupun jaringan.</p>
     </div>
     @auth
-        <a href="{{ route('home') }}" class="btn btn-custom-gold">
+        <a href="{{ route('gangguan.index') }}" class="btn btn-custom-gold">
             <i class="bi bi-plus-lg me-1"></i> Ajukan Gangguan
         </a>
     @endauth
