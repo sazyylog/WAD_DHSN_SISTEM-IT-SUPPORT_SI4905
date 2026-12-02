@@ -44,6 +44,8 @@ Route::middleware('guest')->group(function () {
 // =========================================================
 Route::middleware('auth')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
+    Route::get('/gangguan', [GangguanController::class, 'index'])->name('gangguan.index');
+    Route::post('/gangguan', [GangguanController::class, 'store'])->name('gangguan.store');
 
     // ---------------------------------------------------------
     // MODUL C: KNOWLEDGE BASE / FAQ (RYAN)
@@ -89,8 +91,6 @@ Route::middleware('auth')->group(function () {
     // ---------------------------------------------------------
     // MODUL A: GANGGUAN & STATUS LAYANAN (HASNA)
     // ---------------------------------------------------------
-    Route::get('/gangguan', [GangguanController::class, 'index'])->name('gangguan.index');
-    Route::post('/gangguan', [GangguanController::class, 'store'])->name('gangguan.store');
     Route::get('/gangguan/{gangguan}/edit', [GangguanController::class, 'edit'])->name('gangguan.edit');
     Route::put('/gangguan/{gangguan}', [GangguanController::class, 'update'])->name('gangguan.update');
     Route::delete('/gangguan/{gangguan}', [GangguanController::class, 'destroy'])->name('gangguan.destroy');
