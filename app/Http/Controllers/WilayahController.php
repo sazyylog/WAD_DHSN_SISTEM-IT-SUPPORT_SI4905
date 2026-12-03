@@ -11,7 +11,7 @@ class WilayahController extends Controller
         $response = Http::get('https://www.emsifa.com/api-wilayah-indonesia/api/provinces.json');
         $json = $response->json();
 
-        $provinsi = $json;
+        $provinsi = $json ?? [];
 
         return view('wilayah.index', compact('provinsi'));
     }
