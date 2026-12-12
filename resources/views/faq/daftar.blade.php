@@ -6,16 +6,21 @@
 
 @section('content')
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
-    <div>
-        <h2 class="fw-bold mb-1">Knowledge Base & FAQ</h2>
-        <p class="text-github-muted mb-0">Kelola master artikel solusi teknis, panduan mandiri, dan langkah
-            troubleshooting.</p>
-    </div>
+<div>
+    <h2 class="fw-bold mb-1">Knowledge Base & FAQ</h2>
+    <p class="text-github-muted mb-0">Kelola master artikel solusi teknis, panduan mandiri, dan langkah
+        troubleshooting.</p>
+</div>
+<div class="d-flex gap-2">
+    <a href="{{ url('/wilayah') }}" class="btn btn-outline-warning">
+        <i class="bi bi-geo-alt me-1"></i> Data Wilayah
+    </a>
     @can('kelola-faq-baru')
     <a href="{{ route('faq.create') }}" class="btn btn-custom-gold">
         <i class="bi bi-plus-lg me-1"></i> Tambah Artikel
     </a>
     @endcan
+</div>
 </div>
 
 <div class="card card-custom shadow-sm">

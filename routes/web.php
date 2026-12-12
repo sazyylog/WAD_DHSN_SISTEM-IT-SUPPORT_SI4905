@@ -7,6 +7,7 @@ use App\Http\Controllers\FaqController;
 use App\Http\Controllers\GangguanController;
 use App\Http\Controllers\StatusLayananController;
 use App\Http\Controllers\TeknisiController;
+use App\Http\Controllers\WilayahController;
 use Illuminate\Support\Facades\Route;
 
 // =========================================================
@@ -14,7 +15,8 @@ use Illuminate\Support\Facades\Route;
 // =========================================================
 Route::view('/', 'templates.dashboard')->name('home');
 Route::view('/dashboard', 'templates.dashboard')->name('dashboard');
-
+// Tugas W11: Consume API Wilayah Indonesia (Publik)
+Route::get('/wilayah', [WilayahController::class, 'index']);
 // Modul C: Daftar Knowledge Base / FAQ (Ryan - Publik)
 Route::get('/faq', [FaqController::class, 'daftar'])->name('faq.daftar');
 
